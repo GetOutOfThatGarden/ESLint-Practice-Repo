@@ -1,4 +1,5 @@
 {
+  "funding": "https://github.com/sponsors/GetOutOfThatGarden",
   "name": "eslint-practice-repo",
   "version": "1.0.0",
   "description": "Practicing how to use ESLint. Check out the README to see what I've learned.",
